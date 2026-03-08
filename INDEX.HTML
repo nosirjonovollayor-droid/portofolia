@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Umar Pro Live | Professional Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --primary: #38bdf8; --bg: #0b0f1a; --card: #161b2a; --text: #e2e8f0; }
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Poppins', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+        
+        /* 🧭 Navbar */
+        nav {
+            position: fixed; top: 0; width: 100%; padding: 20px 10%;
+            display: flex; justify-content: space-between; align-items: center;
+            background: rgba(11, 15, 26, 0.8); backdrop-filter: blur(10px); z-index: 1000;
+        }
+        nav .logo { font-family: 'Orbitron'; color: var(--primary); font-weight: bold; font-size: 1.5rem; text-decoration: none; }
+        nav ul { display: flex; list-style: none; gap: 20px; }
+        nav ul a { color: var(--text); text-decoration: none; transition: 0.3s; font-size: 0.9rem; }
+        nav ul a:hover { color: var(--primary); }
+
+        /* 🌌 Hero Section */
+        header { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; background: radial-gradient(circle at center, #1e293b 0%, #0b0f1a 100%); text-align: center; padding: 0 20px; }
+        h1 { font-family: 'Orbitron'; font-size: clamp(2.5rem, 8vw, 4rem); color: var(--primary); text-shadow: 0 0 15px var(--primary); margin-bottom: 10px; }
+        
+        /* 👤 Sections General */
+        section { padding: 100px 10%; }
+        h2 { font-family: 'Orbitron'; color: var(--primary); text-align: center; margin-bottom: 50px; position: relative; }
+        h2::after { content: ''; display: block; width: 50px; height: 3px; background: var(--primary); margin: 10px auto; }
+
+        .about-section { display: flex; align-items: center; gap: 50px; flex-wrap: wrap; }
+        .about-text { flex: 1; min-width: 300px; }
+        .about-text p { font-size: 1.1rem; color: #94a3b8; margin-bottom: 20px; }
+
+        /* 📊 Skills Section */
+        .skills-container { flex: 1; min-width: 300px; }
+        .skill-bar { margin-bottom: 20px; }
+        .skill-info { display: flex; justify-content: space-between; margin-bottom: 5px; }
+        .bar-bg { background: #1e293b; height: 10px; border-radius: 5px; overflow: hidden; }
+        .bar-fill { background: var(--primary); height: 100%; border-radius: 5px; box-shadow: 0 0 10px var(--primary); transition: 1s ease-in-out; }
+
+        /* 📈 Stats Section */
+        .stats { display: flex; justify-content: space-around; padding: 50px 10%; background: var(--card); text-align: center; flex-wrap: wrap; gap: 30px; }
+        .stat-item h3 { font-size: 2.5rem; color: var(--primary); font-family: 'Orbitron'; }
+
+        /* 🛠 Grid Styles */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+        .card { background: var(--card); padding: 30px; border-radius: 20px; border: 1px solid #2d3748; transition: 0.4s; text-align: center; }
+        .card:hover { border-color: var(--primary); transform: translateY(-10px); box-shadow: 0 10px 30px rgba(56, 189, 248, 0.1); }
+        .card i { font-size: 2.5rem; color: var(--primary); margin-bottom: 20px; }
+
+        /* ✉️ Contact Form */
+        .contact-container { max-width: 700px; margin: 0 auto; background: var(--card); padding: 40px; border-radius: 20px; border: 1px solid #2d3748; }
+        .input-group { margin-bottom: 20px; text-align: left; }
+        .input-group label { display: block; margin-bottom: 5px; color: var(--primary); font-size: 0.9rem; }
+        .input-group input, .input-group textarea { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #2d3748; background: #0b0f1a; color: white; outline: none; }
+        .input-group input:focus { border-color: var(--primary); }
+
+        .btn { display: inline-block; padding: 12px 30px; background: var(--primary); color: var(--bg); border-radius: 30px; text-decoration: none; font-weight: bold; transition: 0.3s; border: none; cursor: pointer; }
+        .btn:hover { background: white; transform: scale(1.05); }
+
+        footer { text-align: center; padding: 40px; background: #070a13; border-top: 1px solid #1e293b; }
+        .social-links { margin-top: 20px; display: flex; justify-content: center; gap: 20px; }
+        .social-links a { color: var(--text); font-size: 1.5rem; transition: 0.3s; }
+        .social-links a:hover { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#" class="logo">UMAR PRO</a>
+    <ul>
+        <li><a href="#about">Men haqimda</a></li>
+        <li><a href="#services">Xizmatlar</a></li>
+        <li><a href="#projects">Loyihalar</a></li>
+        <li><a href="#contact">Aloqa</a></li>
+    </ul>
+</nav>
+
+<header>
+    <h1>UMAR PRO LIVE</h1>
+    <p style="font-size: 1.2rem; letter-spacing: 5px; color: #94a3b8;">CODE | CREATE | CONQUER</p>
+    <a href="#projects" class="btn" style="margin-top: 30px;">Loyihalarni ko'rish</a>
+</header>
+
+<section id="about" class="about-section">
+    <div class="about-text">
+        <h2>MEN HAQIMDA</h2>
+        <p>Assalomu alaykum! Men <b>Umar</b>, murakkab muammolarga kreativ yechim topishni yaxshi ko'radigan dasturchiman. Telegram ekotizimida va veb-dunyosida zamonaviy loyihalar yarataman.</p>
+        <p>Mening maqsadim — biznes jarayonlarni avtomatlashtirish orqali odamlarning og'irini yengil qilish. Har bir loyihamda sifat va xavfsizlik birinchi o'rinda turadi.</p>
+    </div>
+    
+    <div class="skills-container">
+        <div class="skill-bar">
+            <div class="skill-info"><span>Python (Aiogram)</span><span>95%</span></div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 95%;"></div></div>
+        </div>
+        <div class="skill-bar">
+            <div class="skill-info"><span>Frontend (HTML/CSS/JS)</span><span>85%</span></div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 85%;"></div></div>
+        </div>
+        <div class="skill-bar">
+            <div class="skill-info"><span>Database (SQL)</span><span>80%</span></div>
+            <div class="bar-bg"><div class="bar-fill" style="width: 80%;"></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <div class="stat-item"><h3>20+</h3><p>Loyihalar</p></div>
+    <div class="stat-item"><h3>15+</h3><p>Mijozlar</p></div>
+    <div class="stat-item"><h3>24/7</h3><p>Support</p></div>
+</section>
+
+<section id="services">
+    <h2>XIZMATLARIM</h2>
+    <div class="grid">
+        <div class="card">
+            <i class="fab fa-telegram"></i>
+            <h3>Bot Yaratish</h3>
+            <p>Murakkab savdo, admin va AI integratsiyali Telegram botlar.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-code"></i>
+            <h3>Web Dasturlash</h3>
+            <p>Zamonaviy, tezkor va mobil qurilmalarga mos veb-saytlar.</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-rocket"></i>
+            <h3>Avtomatlashtirish</h3>
+            <p>Rutin ishlarni bajaruvchi maxsus skriptlar va dasturlar.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="projects">
+    <h2>SO'NGGI LOYIHALAR</h2>
+    <div class="grid">
+        <div class="card">
+            <i class="fas fa-robot"></i>
+            <h3>Umar Pro Bot</h3>
+            <p>Professional portfolio va xizmat ko'rsatish boti.</p>
+            <a href="https://t.me/umar_prolive_bot" class="btn" style="padding: 8px 15px; font-size: 0.8rem;">Ochish</a>
+        </div>
+        <div class="card">
+            <i class="fas fa-shopping-cart"></i>
+            <h3>E-Commerce System</h3>
+            <p>To'liq avtomatlashgan do'kon boshqaruv tizimi.</p>
+            <a href="#" class="btn" style="padding: 8px 15px; font-size: 0.8rem;">Ko'rish</a>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>ALOQA</h2>
+    <div class="contact-container">
+        <form>
+            <div class="input-group">
+                <label>Ismingiz</label>
+                <input type="text" placeholder="Ismingizni kiriting..." required>
+            </div>
+            <div class="input-group">
+                <label>Telegram / Telefon</label>
+                <input type="text" placeholder="@username yoki raqamingiz..." required>
+            </div>
+            <div class="input-group">
+                <label>Xabar</label>
+                <textarea rows="4" placeholder="Loyihangiz haqida yozing..."></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Xabarni Yuborish</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Umar Pro Live. Barcha huquqlar himoyalangan.</p>
+    <div class="social-links">
+        <a href="https://t.me/intixo0707" target="_blank"><i class="fab fa-telegram"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+</footer>
+
+</body>
+</html>
